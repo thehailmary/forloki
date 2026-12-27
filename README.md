@@ -4,7 +4,7 @@
 
 ### ・・・・・ ━━━╋
 
-loki enthusiast. don't play with me about loki or i will jump at you literally ‿‿‿‿ don't take my insult and jokes personally, that's just my default setting
+loki enthusiast. don't play with me about loki or i will jump at you literally ‿‿‿‿ don't take my insult and jokes personally, that's just my default setting. i'm also a huge chud who bullies my brother that doesn't deserve to be bullied because he's very worthy
 
 - deadlock fandom interact
 - i also play marvel rivals

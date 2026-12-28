@@ -39,14 +39,26 @@ my worthy, wonderful, delightful
 
 <br>
 <br>
-<hr>
-
-<div align="center">
-  <img src="https://i.ibb.co/S4ZwmnHZ/Untitled137-20261227012300.png" width="150" alt="bruhwhatisthis">
-</div>
 
 _______
          deadlock interact ・ TMNT interact ・ valorant interact ・ dota 2 interact ・ marvel obviously interact ・ dankyjaboo fan Iwill kiss youon your fat gay lips
+         
+<hr>
+
+<p align="center">
+  <img src="https://i.ibb.co.com/fzNDpxYC/f07313e28a50f46beb419023813045ab.gif" alt="laueyson" width="700" />
+</p>
+
+<details>
+<summary></summary>
+<p align="center">
+  <img src="https://i.ibb.co.com/chBjdP8X/8f27cdd23060e4a7c839f80da530bb99.gif" alt="brodinsons" width="550" />
+</p>
+</details>
+
+
 <hr>
 <br>
-<img src="https://i.ibb.co.com/fzNDpxYC/f07313e28a50f46beb419023813045ab.gif" alt="Demo animation" align="right" width="320" />
+<div align="center">
+  <img src="https://i.ibb.co/S4ZwmnHZ/Untitled137-20261227012300.png" width="150" alt="bruhwhatisthis">
+</div>

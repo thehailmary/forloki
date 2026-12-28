@@ -1,16 +1,19 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=400&style=italic&size=20&duration=4000&pause=1000&color=4b7b73&center=true&vCenter=true&width=700&height=42&lines=%22Kneel+before+me.+I+said%2C+KNEEL%21%22;" alt="Kneel before me. I said, KNEEL!" /><br />
+</p>
+
 <img src="https://i.ibb.co/gLzmM6G7/Untitled137-20261227012023.png" width="1000" />
 
-<img src="https://i.ibb.co/x8CSNjnY/Untitled137-20261227002532.png" alt="Project screenshot" align="right" width="350" />
+<img src="https://i.ibb.co/x8CSNjnY/Untitled137-20261227002532.png" alt="Project screenshot" align="right" width="300" />
 
 ### ・・・・・ ━━━╋
 
-loki enthusiast. don't play with me about loki or i will jump at you literally ‿‿‿‿ don't take my insult and jokes personally, that's just my default setting. i'm also a huge chud who bullies my brother that doesn't deserve to be bullied because he's very worthy
+loki laufeyson. everyone whom defy me will die ‿‿‿‿ #killedmymother ・ #iamadopted ・ #killedbothofmydads ・ #killedthorsfriendstooprobably ・ #attemptedtokillmybrother ・ #attemptedtowipeoutarace ・ #isallpowerful ・ #thebetterbrother
 
-- deadlock fandom interact
-- i also play marvel rivals
+
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=YOURUSERNAME&label=𖥔&color=81998D&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=yourhumbleking&label=𖥔&color=81998D&style=flat" alt="Profile Views" />
 </p>
 
 <table>
@@ -20,14 +23,17 @@ loki enthusiast. don't play with me about loki or i will jump at you literally �
 <details>
 <summary>mᥲde ᑲy</summary>
   <br>
-his humble brother 𝘁hor
+my worthy, wonderful, delightful
 <br>
-(click for his gh)
+  brother 𝗍hor 🗲
 <br>
-<br>
+<hr>
           <a href="https://github.com/thehailmary">
-          <img width="200" src="https://i.ibb.co/1fkPMPGp/Untitled137-20261227010654.png" alt="myaccount">
+          <img width="150" src="https://i.ibb.co.com/S45np21k/Untitled137-Restored-20261229020819.png" alt="myaccount">
         </a>
+  <br>
+  <br>
+  (click for his gh)
 </details>
 </table>
 
@@ -38,3 +44,9 @@ his humble brother 𝘁hor
 <div align="center">
   <img src="https://i.ibb.co/S4ZwmnHZ/Untitled137-20261227012300.png" width="150" alt="bruhwhatisthis">
 </div>
+
+_______
+         deadlock interact ・ TMNT interact ・ valorant interact ・ dota 2 interact ・ marvel obviously interact ・ dankyjaboo fan Iwill kiss youon your fat gay lips
+<hr>
+<br>
+<img src="https://i.ibb.co.com/fzNDpxYC/f07313e28a50f46beb419023813045ab.gif" alt="Demo animation" align="right" width="320" />

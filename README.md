@@ -42,7 +42,11 @@ my worthy, wonderful, delightful
 
 _______
          deadlock interact ・ TMNT interact ・ valorant interact ・ dota 2 interact ・ marvel obviously interact ・ dankyjaboo fan Iwill kiss youon your fat gay lips
-         
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=450&style=italic&size=30&duration=4000&pause=200&color=FFFFFF&center=true&vCenter=true&width=700&height=40&lines=RUSSIANS+DNII%21%21%21;" alt="imukrainianrussiansstrictlydnidnidni" /><br />
+</p>
+
 <hr>
 
 <p align="center">

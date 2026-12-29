@@ -2,9 +2,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=400&style=italic&size=20&duration=4000&pause=1000&color=4b7b73&center=true&vCenter=true&width=700&height=42&lines=%22Kneel+before+me.+I+said%2C+KNEEL%21%22;" alt="Kneel before me. I said, KNEEL!" /><br />
 </p>
 
-<img src="https://i.ibb.co/gLzmM6G7/Untitled137-20261227012023.png" width="1000" />
+<img src="https://i.ibb.co.com/hFDsVcpJ/Untitled137-Restored-20261229192612.png" width="1000" />
 
-<img src="https://i.ibb.co/x8CSNjnY/Untitled137-20261227002532.png" alt="Project screenshot" align="right" width="300" />
+<img src="https://i.ibb.co/x8CSNjnY/Untitled137-20261227002532.png" alt="Project screenshot" align="right" width="350" />
 
 ### ・・・・・ ━━━╋
 
